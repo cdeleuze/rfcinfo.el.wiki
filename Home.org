@@ -1,1 +1,3 @@
 Welcome to the rfcinfo.el wiki!
+
+Have a look at the [[file:Tutorial][Tutorial]]
